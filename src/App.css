@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #1f2933;
+  background-color: #f5f7fa;
+  line-height: 1.5;
+}
+
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 1.5rem 1rem;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border: 1px solid #d9e2ec;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.header {
+  margin-bottom: 0.75rem;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  line-height: 1.2;
+  color: #1d3557;
+}
+
+.job-title {
+  margin: 0.25rem 0 0;
+  font-size: 1rem;
+  color: #52606d;
+}
+
+.bio {
+  margin: 0 0 1.25rem;
+  font-size: 1rem;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.action-primary {
+  color: #ffffff;
+  background-color: #1d3557;
+}
+
+.action-primary:hover {
+  background-color: #2a4d7a;
+}
+
+.action-secondary {
+  color: #1d3557;
+  background-color: #e6f0ff;
+  border: 1px solid #1d3557;
+}
+
+.action-secondary:hover {
+  background-color: #d3e4ff;
+}
+
+.action:focus-visible,
+.contact a:focus-visible {
+  outline: 3px solid #f0a500;
+  outline-offset: 2px;
+}
+
+.contact {
+  padding-top: 1rem;
+  border-top: 1px solid #d9e2ec;
+}
+
+.contact h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.125rem;
+}
+
+.contact dl {
+  margin: 0;
+}
+
+.contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  padding: 0.4rem 0;
+}
+
+.contact dt {
+  min-width: 5rem;
+  font-weight: 600;
+}
+
+.contact dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.contact a {
+  display: inline-block;
+  min-height: 44px;
+  padding: 0.5rem 0;
+  color: #1d3557;
+}
+
+@media (min-width: 480px) {
+  .actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .action {
+    flex: 1 1 30%;
+  }
+}
